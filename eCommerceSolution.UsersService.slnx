@@ -2,4 +2,5 @@
   <Project Path="eCommerce.API/eCommerce.API.csproj" />
   <Project Path="eCommerce.Core/eCommerce.Core.csproj" />
   <Project Path="eCommerce.Infrastructure/eCommerce.Infrastructure.csproj" />
+  <Project Path="UsersUnitTests/UsersUnitTests.csproj" Id="770e8879-d9b6-4d9c-8ec8-24a87b4d2879" />
 </Solution>
