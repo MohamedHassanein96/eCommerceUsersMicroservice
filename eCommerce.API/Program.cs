@@ -11,6 +11,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddInfrastructure();
 builder.Services.AddCore();
 
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+
 //add controllers
 builder.Services.AddControllers()
     .AddJsonOptions(option =>
@@ -46,6 +50,9 @@ app.UseRouting();
 // add cors
 app.UseCors();
 
+
+app.UseSwagger();
+app.UseSwaggerUI();
 
 //Auth
 app.UseAuthentication();
